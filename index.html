@@ -3,236 +3,367 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Palo de Hockey Adidas LX24</title>
+    <meta name="description" content="HockeyFlow, la app para organizar entrenamientos y mejorar tu juego.">
+    <title>HockeyFlow | Registro y soporte</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+    <header class="encabezado" id="inicio">
+        <div class="barra-navegacion">
+            <a class="marca" href="#inicio" aria-label="Ir al inicio de HockeyFlow">
+                Hockey<span>Flow</span>
+            </a>
 
-    <!-- ENCABEZADO -->
-    <header>
-        <div>
-            <h1>Adidas Hockey Store</h1>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="#registro">Registro</a></li>
+                    <li><a href="#contacto">Soporte</a></li>
+                </ul>
+            </nav>
         </div>
 
-        <div>
-            <input type="text" placeholder="Buscar productos...">
-            <button>Buscar</button>
+        <div class="presentacion">
+            <p class="etiqueta">Entrenamiento de hockey en un solo lugar</p>
+            <h1>Entrena con objetivos claros y registra cada avance</h1>
+            <p>
+                HockeyFlow te ayuda a organizar rutinas, seguir tu evolución y
+                conectar con una comunidad que comparte tu pasión por el deporte.
+            </p>
+            <a class="boton boton-principal" href="#registro">Crear mi cuenta</a>
         </div>
-
-        <nav>
-            <ul>
-                <li><a href="#">Inicio</a></li>
-                <li><a href="#">Palos</a></li>
-                <li><a href="#">Indumentaria</a></li>
-                <li><a href="#">Ofertas</a></li>
-                <li><a href="#">Contacto</a></li>
-            </ul>
-        </nav>
     </header>
 
     <main>
+        <section class="beneficios" id="beneficios" aria-labelledby="titulo-beneficios">
+            <div class="contenedor">
+                <h2 id="titulo-beneficios">Todo lo que necesitas para mejorar</h2>
 
-        <!-- PRESENTACIÓN DEL PRODUCTO -->
-        <section class="producto-principal">
-            <h2>Palo de Hockey Adidas LX24 Carbon</h2>
+                <div class="lista-beneficios">
+                    <article>
+                        <span class="numero" aria-hidden="true">01</span>
+                        <h3>Rutinas personales</h3>
+                        <p>Organiza ejercicios de técnica, velocidad y resistencia.</p>
+                    </article>
 
-            <p><strong>Estado:</strong> Nuevo</p>
+                    <article>
+                        <span class="numero" aria-hidden="true">02</span>
+                        <h3>Progreso medible</h3>
+                        <p>Registra entrenamientos y compara tus resultados.</p>
+                    </article>
 
-            <figure>
-                <img 
-                    src="https://www.teamsports.co.nz/media/catalog/product/cache/4c3489f8c34d423bbefc2fa765b64675/b/r/br4551_0.jpg"
-                    alt="Palo de hockey Adidas LX24 color negro y verde"
-                    width="400">
-                <figcaption>
-                    Palo profesional Adidas LX24 fabricado en carbono.
-                </figcaption>
-            </figure>
-
+                    <article>
+                        <span class="numero" aria-hidden="true">03</span>
+                        <h3>Comunidad deportiva</h3>
+                        <p>Comparte objetivos y aprende junto a otros jugadores.</p>
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <!-- MÓDULO DE COMPRA -->
-        <section class="compra">
-            <h2>Precio y formas de pago</h2>
+        <section class="seccion-formulario" id="registro" aria-labelledby="titulo-registro">
+            <div class="contenedor formulario-layout">
+                <div class="introduccion-formulario">
+                    <p class="etiqueta">Nueva cuenta</p>
+                    <h2 id="titulo-registro">Regístrate en HockeyFlow</h2>
+                    <p>Completa tus datos para personalizar tu experiencia de entrenamiento.</p>
+                </div>
 
-            <p class="precio-anterior">
-                <del>$350.000</del>
-            </p>
+                <form
+                    action="https://formspree.io/f/mpqewvrg"
+                    method="POST"
+                    aria-labelledby="titulo-registro">
+                    <fieldset>
+                        <legend>Datos personales</legend>
 
-            <p class="precio-actual">
-                <strong>$279.999</strong>
-            </p>
+                        <div class="grupo-campos">
+                            <div class="campo campo-completo">
+                                <label for="nombre">Nombre completo</label>
+                                <input
+                                    type="text"
+                                    id="nombre"
+                                    name="nombre"
+                                    placeholder="Ej: Sofía Ramírez"
+                                    autocomplete="name"
+                                    minlength="3"
+                                    maxlength="60"
+                                    required>
+                            </div>
 
-            <p class="descuento">
-                <strong>20% OFF</strong>
-            </p>
+                            <div class="campo">
+                                <label for="email-registro">Correo electrónico</label>
+                                <input
+                                    type="email"
+                                    id="email-registro"
+                                    name="email"
+                                    placeholder="nombre@ejemplo.com"
+                                    autocomplete="email"
+                                    maxlength="100"
+                                    required>
+                            </div>
 
-            <p>
-                Hasta 6 cuotas sin interés de $46.666
-            </p>
+                            <div class="campo">
+                                <label for="contrasena">Contraseña</label>
+                                <input
+                                    type="password"
+                                    id="contrasena"
+                                    name="contrasena"
+                                    placeholder="Mínimo 8 caracteres"
+                                    autocomplete="new-password"
+                                    minlength="8"
+                                    maxlength="64"
+                                    pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,64}"
+                                    title="Debe incluir al menos una mayúscula, una minúscula y un número."
+                                    required>
+                                <small>Debe incluir mayúscula, minúscula y número.</small>
+                            </div>
 
-            <button class="boton-principal">Comprar ahora</button>
-            <button>Agregar al carrito</button>
+                            <div class="campo">
+                                <label for="edad">Edad</label>
+                                <input
+                                    type="number"
+                                    id="edad"
+                                    name="edad"
+                                    placeholder="Ej: 18"
+                                    autocomplete="off"
+                                    min="13"
+                                    max="100"
+                                    required>
+                            </div>
+
+                            <div class="campo">
+                                <label for="fecha-nacimiento">Fecha de nacimiento</label>
+                                <input
+                                    type="date"
+                                    id="fecha-nacimiento"
+                                    name="fecha_nacimiento"
+                                    autocomplete="bday"
+                                    min="1926-01-01"
+                                    max="2013-12-31"
+                                    required>
+                            </div>
+
+                            <div class="campo campo-completo">
+                                <label for="usuario">Nombre de usuario</label>
+                                <input
+                                    type="text"
+                                    id="usuario"
+                                    name="usuario"
+                                    placeholder="Entre 5 y 12 letras o números"
+                                    autocomplete="username"
+                                    minlength="5"
+                                    maxlength="12"
+                                    pattern="[A-Za-z0-9]{5,12}"
+                                    title="Usa entre 5 y 12 caracteres, únicamente letras y números."
+                                    required>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Ubicación</legend>
+
+                        <div class="grupo-campos">
+                            <div class="campo">
+                                <label for="pais">País</label>
+                                <select id="pais" name="pais" autocomplete="country-name" required>
+                                    <option value="">Selecciona un país</option>
+                                    <option value="argentina">Argentina</option>
+                                    <option value="brasil">Brasil</option>
+                                    <option value="chile">Chile</option>
+                                    <option value="espana">España</option>
+                                    <option value="mexico">México</option>
+                                    <option value="uruguay">Uruguay</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+
+                            <div class="campo">
+                                <label for="ciudad">Ciudad de residencia</label>
+                                <input
+                                    type="text"
+                                    id="ciudad"
+                                    name="ciudad"
+                                    list="lista-ciudades"
+                                    placeholder="Escribe o selecciona tu ciudad"
+                                    autocomplete="address-level2"
+                                    maxlength="60"
+                                    required>
+
+                                <datalist id="lista-ciudades">
+                                    <option value="Buenos Aires"></option>
+                                    <option value="Córdoba"></option>
+                                    <option value="La Plata"></option>
+                                    <option value="Mar del Plata"></option>
+                                    <option value="Mendoza"></option>
+                                    <option value="Rosario"></option>
+                                </datalist>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Perfil deportivo</legend>
+
+                        <div class="campo">
+                            <span class="label-grupo" id="genero-label">Género</span>
+                            <div class="opciones" role="radiogroup" aria-labelledby="genero-label">
+                                <label for="genero-mujer">
+                                    <input type="radio" id="genero-mujer" name="genero" value="mujer" required>
+                                    Mujer
+                                </label>
+                                <label for="genero-hombre">
+                                    <input type="radio" id="genero-hombre" name="genero" value="hombre">
+                                    Hombre
+                                </label>
+                                <label for="genero-no-binario">
+                                    <input type="radio" id="genero-no-binario" name="genero" value="no_binario">
+                                    No binario
+                                </label>
+                                <label for="genero-sin-respuesta">
+                                    <input type="radio" id="genero-sin-respuesta" name="genero" value="prefiero_no_decirlo">
+                                    Prefiero no decirlo
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="campo">
+                            <span class="label-grupo" id="intereses-label">Intereses</span>
+                            <div class="opciones" role="group" aria-labelledby="intereses-label">
+                                <label for="interes-tecnica">
+                                    <input type="checkbox" id="interes-tecnica" name="intereses" value="tecnica">
+                                    Técnica
+                                </label>
+                                <label for="interes-fisico">
+                                    <input type="checkbox" id="interes-fisico" name="intereses" value="preparacion_fisica">
+                                    Preparación física
+                                </label>
+                                <label for="interes-nutricion">
+                                    <input type="checkbox" id="interes-nutricion" name="intereses" value="nutricion">
+                                    Nutrición
+                                </label>
+                                <label for="interes-comunidad">
+                                    <input type="checkbox" id="interes-comunidad" name="intereses" value="comunidad">
+                                    Comunidad
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="campo">
+                            <label for="biografia">Biografía corta</label>
+                            <textarea
+                                id="biografia"
+                                name="biografia"
+                                rows="5"
+                                placeholder="Cuéntanos sobre tu experiencia y tus objetivos"
+                                minlength="20"
+                                maxlength="300"
+                                required></textarea>
+                            <small>Entre 20 y 300 caracteres.</small>
+                        </div>
+                    </fieldset>
+
+                    <button class="boton boton-principal" type="submit">
+                        Crear cuenta
+                    </button>
+                </form>
+            </div>
         </section>
 
-        <!-- FICHA TÉCNICA -->
-        <section>
-            <h2>Información del producto</h2>
+        <section class="seccion-formulario soporte" id="contacto" aria-labelledby="titulo-contacto">
+            <div class="contenedor formulario-layout">
+                <div class="introduccion-formulario">
+                    <p class="etiqueta">Centro de ayuda</p>
+                    <h2 id="titulo-contacto">Contacta con soporte</h2>
+                    <p>Envíanos tu consulta y nuestro equipo te responderá por correo electrónico.</p>
+                </div>
 
-            <details>
-                <summary>Ficha técnica</summary>
+                <form
+                    action="https://formspree.io/f/mpqewvrg"
+                    method="POST"
+                    aria-labelledby="titulo-contacto">
+                    <fieldset>
+                        <legend>Tu consulta</legend>
 
-                <ul>
-                    <li>Marca: Adidas</li>
-                    <li>Modelo: LX24 Carbon</li>
-                    <li>Material: 90% carbono</li>
-                    <li>Peso: 520 g</li>
-                    <li>Tamaño: 37.5 pulgadas</li>
-                    <li>Uso recomendado: Hockey profesional</li>
-                </ul>
-            </details>
+                        <div class="grupo-campos">
+                            <div class="campo">
+                                <label for="contacto-nombre">Nombre</label>
+                                <input
+                                    type="text"
+                                    id="contacto-nombre"
+                                    name="nombre"
+                                    placeholder="Nombre y apellido"
+                                    autocomplete="name"
+                                    minlength="3"
+                                    maxlength="60"
+                                    required>
+                            </div>
 
-            <article>
-                <h3>Descripción</h3>
+                            <div class="campo">
+                                <label for="contacto-email">Correo electrónico</label>
+                                <input
+                                    type="email"
+                                    id="contacto-email"
+                                    name="email"
+                                    placeholder="nombre@ejemplo.com"
+                                    autocomplete="email"
+                                    maxlength="100"
+                                    required>
+                            </div>
 
-                <p>
-                    El palo de hockey Adidas LX24 Carbon está diseñado para jugadores
-                    de alto rendimiento que buscan máxima potencia y precisión.
-                    Su composición de carbono brinda mayor rigidez y control en cada
-                    golpe, mientras que su diseño ergonómico mejora el manejo de la bocha.
-                </p>
+                            <div class="campo campo-completo">
+                                <label for="motivo">Motivo de contacto</label>
+                                <select id="motivo" name="motivo" required>
+                                    <option value="">Selecciona una opción</option>
+                                    <option value="cuenta">Problemas con mi cuenta</option>
+                                    <option value="entrenamientos">Entrenamientos y rutinas</option>
+                                    <option value="pagos">Pagos o suscripciones</option>
+                                    <option value="sugerencia">Sugerencias</option>
+                                    <option value="otro">Otro motivo</option>
+                                </select>
+                            </div>
 
-                <p>
-                    Ideal para entrenamientos intensivos y competencias oficiales,
-                    ofreciendo resistencia y durabilidad profesional.
-                </p>
-            </article>
+                            <div class="campo campo-completo">
+                                <label for="mensaje">Mensaje detallado</label>
+                                <textarea
+                                    id="mensaje"
+                                    name="mensaje"
+                                    rows="7"
+                                    placeholder="Describe el problema con la mayor cantidad de detalles posible"
+                                    minlength="20"
+                                    maxlength="1000"
+                                    required></textarea>
+                            </div>
+
+                            <div class="campo campo-completo">
+                                <label class="opcion-terminos" for="terminos">
+                                    <input
+                                        type="checkbox"
+                                        id="terminos"
+                                        name="acepta_terminos"
+                                        value="si"
+                                        required>
+                                    Acepto los términos y condiciones
+                                </label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <button class="boton boton-principal" type="submit">
+                        Enviar consulta
+                    </button>
+                </form>
+            </div>
         </section>
-
-        <!-- OPINIONES -->
-        <section>
-            <h2>Opiniones de usuarios</h2>
-
-            <article>
-                <img 
-                    src="https://randomuser.me/api/portraits/women/44.jpg"
-                    alt="Foto de perfil de Lucía Fernández"
-                    width="70">
-
-                <h3>Lucía Fernández</h3>
-
-                <time datetime="2026-04-18">
-                    18 de abril de 2026
-                </time>
-
-                <p>
-                    Excelente palo. Muy liviano y con gran potencia en los golpes.
-                    Lo uso para competir y realmente marca diferencia.
-                </p>
-            </article>
-
-            <article>
-                <img 
-                    src="https://randomuser.me/api/portraits/men/32.jpg"
-                    alt="Foto de perfil de Martín López"
-                    width="70">
-
-                <h3>Martín López</h3>
-
-                <time datetime="2026-03-30">
-                    30 de marzo de 2026
-                </time>
-
-                <p>
-                    Muy buena calidad de materiales. El grip es cómodo y el control
-                    de la bocha mejora muchísimo.
-                </p>
-            </article>
-
-            <article>
-                <img 
-                    src="https://randomuser.me/api/portraits/women/68.jpg"
-                    alt="Foto de perfil de Sofía Ramírez"
-                    width="70">
-
-                <h3>Sofía Ramírez</h3>
-
-                <time datetime="2026-02-11">
-                    11 de febrero de 2026
-                </time>
-
-                <p>
-                    Llegó rápido y en perfectas condiciones. Muy recomendable para
-                    jugadoras avanzadas.
-                </p>
-            </article>
-        </section>
-
-        <!-- PRODUCTOS RELACIONADOS -->
-        <aside>
-            <h2>Productos relacionados</h2>
-
-            <article>
-                <img 
-                    src="https://http2.mlstatic.com/D_NQ_NP_2X_695712-MLA48973332602_012022-F.webp"
-                    alt="Palo Adidas DF24"
-                    width="180">
-
-                <h3>Palo Adidas DF24</h3>
-
-                <p>$219.999</p>
-            </article>
-
-            <article>
-                <img 
-                    src="https://acdn-us.mitiendanube.com/stores/002/458/854/products/canilleras-adidas-blancas-21-f6698c55f3cb3f9b0016722445853274-1024-1024.webp"
-                    alt="Canilleras Adidas"
-                    width="180">
-
-                <h3>Canilleras Adidas</h3>
-
-                <p>$70.000</p>
-            </article>
-        </aside>
-
     </main>
 
-    <!-- PIE DE PÁGINA -->
     <footer>
-
-        <section>
-            <h3>Contacto</h3>
-            <p>Email: contacto@adidashockey.com</p>
-            <p>Teléfono: +54 11 4567-8900</p>
-        </section>
-
-        <section>
-            <h3>Ayuda</h3>
-
-            <ul>
-                <li><a href="#">Preguntas frecuentes</a></li>
-                <li><a href="#">Envíos</a></li>
-                <li><a href="#">Cambios y devoluciones</a></li>
-            </ul>
-        </section>
-
-        <section>
-            <h3>Medios de pago</h3>
-
-            <p>
-                Tarjetas de crédito, débito, transferencia bancaria y Mercado Pago.
-            </p>
-        </section>
-
-        <section>
-            <h3>Garantía</h3>
-
-            <p>
-                Garantía oficial Adidas de 12 meses por fallas de fabricación.
-            </p>
-        </section>
-
+        <div class="contenedor pie">
+            <a class="marca" href="#inicio">Hockey<span>Flow</span></a>
+            <p>Entrena, registra y mejora.</p>
+            <a href="mailto:soporte@hockeyflow.app">soporte@hockeyflow.app</a>
+        </div>
     </footer>
-
 </body>
 </html>
